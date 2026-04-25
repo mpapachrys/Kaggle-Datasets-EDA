@@ -1,4 +1,4 @@
-Project with @DimitrisPapachrysanthou
+Project with [@DimitrisPapachrysanthou](https://github.com/DimitrisPapachrysanthou)
 
 # Exploratory Data Analysis (EDA) Projects
 
