@@ -1,3 +1,5 @@
+Project with @DimitrisPapachrysanthou
+
 # Exploratory Data Analysis (EDA) Projects
 
 > **Learning Projects** - Part of Big Blue Data Academy Data Science Program  
