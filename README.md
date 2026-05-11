@@ -43,12 +43,3 @@ Two comprehensive EDA projects analyzing real-world datasets, completed as part 
 ## 🔗 Data Sources
 - [Netflix Users Database](https://www.kaggle.com/datasets/smayanj/netflix-users-database)
 - [Superstore Dataset](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final)
-
-## 📁 Repository Structure
-├── Netflix_EDA/
-│ ├── EDA_Netflix_dataset.ipynb
-│ └── README.md
-├── Superstore_EDA/
-│ ├── EDA_superstore_dataset.ipynb
-│ └── README.md
-└── README.md
